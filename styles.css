@@ -1,0 +1,29 @@
+:root{--ink:#23202b;--accent:#8c6d4f;--paper:#faf8f4;--soft:#f1ede5;--text:#26303a;--muted:#5d6873}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--text);background:var(--paper);line-height:1.65}
+h1,h2,h3,header,.btn,.eyebrow,.authority,.steps strong{font-family:Arial,Helvetica,sans-serif}
+h1{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.12;color:var(--ink);margin:.4rem 0 1rem}h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2;color:var(--ink);margin:.3rem 0 1.2rem}h3{color:var(--ink);margin:.2rem 0 .5rem}
+header{position:sticky;top:0;z-index:5;display:flex;gap:1.2rem;align-items:center;justify-content:space-between;padding:.8rem 5vw;background:#fff;border-bottom:1px solid #e3ddd2}
+.brand{display:flex;gap:.7rem;align-items:center;color:var(--ink);text-decoration:none;font-weight:700}.mono{background:var(--ink);color:#fff;padding:.55rem .6rem;letter-spacing:.08em}
+nav{display:flex;gap:1.1rem}nav a{color:var(--text);text-decoration:none;font-size:.95rem}
+section{padding:4.2rem 5vw;max-width:1240px;margin:auto}.hero,.split{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+figure{margin:0}figure img{width:100%;height:100%;max-height:520px;object-fit:cover;display:block}figcaption{font-size:.82rem;color:var(--muted);padding-top:.45rem;font-family:Arial,sans-serif}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--accent)}.eyebrow.light{color:#e8d9b8}
+.lead{font-size:1.18rem}.note{color:var(--muted);font-size:.92rem}.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:.85rem 1.3rem;font-weight:700;border:1px solid var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.small{padding:.6rem .9rem}.btn.lightbtn{background:#fff;color:var(--ink);border-color:#fff}.btn.outline{background:transparent;color:#fff;border-color:#fff}
+.authority{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:2rem;padding-bottom:2rem;border-block:1px solid #e3ddd2}
+.authority div{display:flex;flex-direction:column}.authority strong{font-size:1.7rem;color:var(--ink)}.authority span{color:var(--muted);font-size:.9rem}
+.band{background:var(--ink);color:#f4efe5;max-width:none;padding-inline:max(5vw,calc((100vw - 1240px)/2 + 5vw))}.band h2{color:#fff}
+.checks{columns:2;column-gap:3rem;padding-left:1.2rem}.checks li{margin:.55rem 0;break-inside:avoid}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.grid.one{grid-template-columns:1fr}
+.card{background:#fff;border:1px solid #e3ddd2;border-top:3px solid var(--accent);padding:1.3rem}.card p{margin:0;color:var(--muted)}
+.soft{background:var(--soft);max-width:none;padding-inline:max(5vw,calc((100vw - 1240px)/2 + 5vw))}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;counter-reset:s}
+.steps li{background:#fff;border:1px solid #e3ddd2;padding:1.3rem}.steps strong{display:block;color:var(--ink);margin-bottom:.4rem}.steps span{color:var(--muted)}
+details{background:#fff;border:1px solid #e3ddd2;padding:1rem 1.2rem;margin:.7rem 0}summary{font-family:Arial,sans-serif;font-weight:700;color:var(--ink);cursor:pointer}
+.center{text-align:center}.big{font-size:2.4rem;font-family:Arial,sans-serif;font-weight:700;color:var(--ink);margin:.5rem}
+.textlink{color:var(--accent);font-weight:700}footer{display:flex;flex-direction:column;gap:.35rem;padding:2.5rem 5vw;background:#fff;border-top:1px solid #e3ddd2;color:var(--muted)}
+footer strong{color:var(--ink);font-family:Arial,sans-serif}footer a{color:var(--accent)}
+.float{position:fixed;right:1rem;bottom:1rem;background:#128c4a;color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;padding:.8rem 1.1rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+@media(max-width:900px){nav{display:none}.hero,.split{grid-template-columns:1fr}.grid,.steps{grid-template-columns:1fr 1fr}.authority{grid-template-columns:1fr 1fr}.checks{columns:1}}
+@media(max-width:560px){section{padding:3rem 1.2rem}header{padding:.7rem 1rem}.brand span:last-child{font-size:.92rem}.btn.small{display:none}.grid,.steps,.authority{grid-template-columns:1fr}h1{font-size:2rem}.float{right:.8rem;bottom:.8rem;padding:.7rem .95rem}}
